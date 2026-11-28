@@ -15,7 +15,6 @@ name                     : &name "Junteng Liu"
 description              : &description "Junteng Liu - first-year PhD candidate at the HKUST NLP Group, Hong Kong University of Science and Technology. Research focuses on natural language processing and machine learning."
 url                      : "https://spaldingpitzenur80731.github.io" # The base hostname & protocol for your site
 baseurl                  : "/LJT-Homepage" # the subpath of your site
-category                 :
 repository               : "spaldingpitzenur80731/LJT-Homepage"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
@@ -163,6 +162,7 @@ exclude:
   - .github
   - .jekyll-assets-cache
   - .sass-cache
+  - AGENTS.md
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
@@ -176,10 +176,15 @@ exclude:
   - LICENSE
   - local
   - log
+  - markdown_generator
   - node_modules
   - package.json*
   - Rakefile
   - README
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
   - tmp
   - vendor
 keep_files:
@@ -245,7 +250,7 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-timezone: Etc/UTC # https://en.wikipedia.org/wiki/List_of_tz_database_time_timezone
+timezone: Etc/UTC # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
